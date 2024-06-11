@@ -125,14 +125,20 @@ La salida es un json con la siguiente estructura.
 ## Menu
 
 ### [GET] Obtener menu
-
 Este microservicio se encarga de devolver el menu del restaurante al usuario.
 
-#### Endpoint:
+#### Endpoint
+http://192.168.49.2:30019/obtener-menu
 
-#### Entradas:
+#### Entrada
+No tiene entradas.
 
-#### Salidas:
+#### Salida
+La salida es un json con la siguiente estructura.
+
+```
+{"data": {"types": [{"id": 1, "name": "MainCourse"}, {"id": 2, "name": "Drink"}, {"id": 3, "name": "Dessert"}], "MainCourses": [{"id": 1, "name": "Pizza Margarita"}, {"id": 2, "name": "Spaghetti Carbonara"}, {"id": 3, "name": "Lasagna"}, {"id": 4, "name": "Chicken Alfredo"}, {"id": 5, "name": "Beef Wellington"}, {"id": 6, "name": "Sushi"}, {"id": 7, "name": "Burger"}, {"id": 8, "name": "Risotto"}, {"id": 9, "name": "Pad Thai"}, {"id": 10, "name": "Tacos"}, {"id": 11, "name": "Paella"}, {"id": 12, "name": "Fish and Chips"}, {"id": 13, "name": "Pho"}, {"id": 14, "name": "Curry"}, {"id": 15, "name": "Fajitas"}, {"id": 16, "name": "Pasta Carbonara"}, {"id": 17, "name": "Steak"}, {"id": 18, "name": "Roast Chicken"}, {"id": 19, "name": "Sushi"}], "Drinks": [{"id": 41, "name": "Mojito"}, {"id": 42, "name": "Margarita"}, {"id": 43, "name": "Martini"}, {"id": 44, "name": "Cosmopolitan"}, {"id": 45, "name": "Gin and Tonic"}, {"id": 46, "name": "Pina Colada"}, {"id": 47, "name": "Daiquiri"}, {"id": 48, "name": "Tequila Sunrise"}, {"id": 49, "name": "Bloody Mary"}, {"id": 50, "name": "Mai Tai"}, {"id": 51, "name": "Old Fashioned"}, {"id": 52, "name": "White Russian"}, {"id": 53, "name": "Long Island Iced Tea"}, {"id": 54, "name": "Singapore Sling"}, {"id": 55, "name": "Moscow Mule"}, {"id": 56, "name": "Margarita"}, {"id": 57, "name": "Gin and Tonic"}, {"id": 58, "name": "Martini"}, {"id": 59, "name": "Sangria"}, {"id": 60, "name": "Negroni"}], "Desserts": [{"id": 21, "name": "Tiramisu"}, {"id": 22, "name": "Cheesecake"}, {"id": 23, "name": "Chocolate Fondant"}, {"id": 24, "name": "Apple Pie"}, {"id": 25, "name": "Creme Brulee"}, {"id": 26, "name": "Banoffee Pie"}, {"id": 27, "name": "Panna Cotta"}, {"id": 28, "name": "Key Lime Pie"}, {"id": 29, "name": "Red Velvet Cake"}, {"id": 30, "name": "Cannoli"}, {"id": 31, "name": "Baklava"}, {"id": 32, "name": "Pavlova"}, {"id": 33, "name": "Cupcakes"}, {"id": 34, "name": "Chocolate Mousse"}, {"id": 35, "name": "Gelato"}, {"id": 36, "name": "Creme Brulee"}, {"id": 37, "name": "Tiramisu"}, {"id": 38, "name": "Chocolate Cake"}, {"id": 39, "name": "Apple Crisp"}, {"id": 40, "name": "Peach Cobbler"}]}, "status": 200, "message": "Menu obtenido correctamente"}
+```
 
 ## Recomendaciones
 

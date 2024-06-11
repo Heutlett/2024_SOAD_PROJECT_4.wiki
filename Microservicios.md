@@ -276,20 +276,65 @@ La salida es un json con la siguiente estructura.
 Este microservicio se encarga de editar una reserva existente en un restaurante en específico.
 
 #### Endpoint
+http://192.168.49.2:30012/editar-reserva
 
 #### Entrada
+La entrada es un json en el body con la siguiente estructura.
+
+```
+{
+    "data":{
+        "method":"editar-reserva",
+        "token":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6ImNsaWVudDEiLCJwYXNzd29yZCI6ImNsaWVudDEiLCJleHAiOjE3MTgxMjkwNjl9.HQIyojA_02Y-Juv2jkJk5p1AyRlooXaw_9Jv_h7kELs",
+        "reservation_id":10,
+        "restaurant_id": 1,
+        "number_of_people": 3,
+        "reservation_date": "2024-12-04",
+        "start_time":"12:00:00",
+        "selected_tables":[
+            2
+        ]
+    }
+}
+```
 
 #### Salida
+La salida es un json con la siguiente estructura.
+```
+{
+    "message": "Reserva editada con éxito"
+}
+```
 
 ### [DELETE] Eliminar reserva
-
 Este microservicio se encarga de eliminar una reserva existente en un restaurante en específico.
 
-#### Endpoint:
+#### Endpoint
+http://192.168.49.2:30013/eliminar-reserva
 
-#### Entradas:
+#### Entrada
+La entrada es un json en el body con el siguiente formato.
 
-#### Salidas:
+```
+{
+    "data":{
+        "method": "eliminar-reserva",
+        "token":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6ImNsaWVudDEiLCJwYXNzd29yZCI6ImNsaWVudDEiLCJleHAiOjE3MTgxMjkzMDF9.EbuJStSGgqzO28t5ztB0ai3KKxYsFecyDrzgs_SO08k",
+        "reservation_date":"2024-12-04",
+        "reservation_id": 10,
+        "restaurant_id":1,
+        "start_time":"12:00:00"
+    }
+}
+```
+
+#### Salida
+```
+{
+    "message": "Reserva eliminada",
+    "status": "200"
+}
+```
 
 ### [GET] Obtener reserva puntual
 

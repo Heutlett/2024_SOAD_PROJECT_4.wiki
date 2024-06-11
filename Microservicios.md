@@ -337,44 +337,110 @@ La entrada es un json en el body con el siguiente formato.
 ```
 
 ### [GET] Obtener reserva puntual
-
 Este microservicio se encarga de devolver la información de una reservación específica.
 
-#### Endpoint:
+#### Endpoint
+http://192.168.49.2:30016/obtener-reserva/?reservation_id=3
 
-#### Entradas:
+#### Entrada
+La entrada es un query param requerido con la siguiente estructura.
+`reservation_id: int`
 
-#### Salidas:
+#### Salida
+La salida es un json con la siguiente estructura.
+```
+{
+    "data": [
+        {
+            "Date_Reserved": "2021-12-01",
+            "End_Time": "17:00:00",
+            "Number_Of_People": 6,
+            "Reservation_ID": 3,
+            "Restaurant_ID": 1,
+            "Start_Time": "15:00:00",
+            "Username": "client1"
+        }
+    ],
+    "message": "Reserva encontrada",
+    "status": 200
+}
+```
 
 ### [GET] Obtener reservas futuras
-
 Este microservicio se encarga de devolver las reservaciones futuras en base a una fecha.
 
-#### Endpoint:
+#### Endpoint
+http://192.168.49.2:30017/obtener-reserva/?time=futuras&token=eyJhbGci...
 
-#### Entradas:
+#### Entrada
+Las entradas son dos query params requeridos y tienen la siguiente estructura.
 
-#### Salidas:
+`time: string: futuras`
+`token: string: token del usuario`
+
+#### Salida
+La salida es un json con la siguiente estructura.
+```
+{
+    "data": [
+        {
+            "Date_Reserved": "2024-10-04",
+            "End_Time": "14:00:00",
+            "Number_Of_People": 2,
+            "Reservation_ID": 6,
+            "Restaurant_ID": 1,
+            "Start_Time": "12:00:00",
+            "User_ID": "client1"
+        },
+        {
+            "Date_Reserved": "2024-11-04",
+            "End_Time": "14:00:00",
+            "Number_Of_People": 2,
+            "Reservation_ID": 7,
+            "Restaurant_ID": 1,
+            "Start_Time": "12:00:00",
+            "User_ID": "client1"
+        },
+        {
+            "Date_Reserved": "2024-10-04",
+            "End_Time": "14:00:00",
+            "Number_Of_People": 2,
+            "Reservation_ID": 8,
+            "Restaurant_ID": 1,
+            "Start_Time": "12:00:00",
+            "User_ID": "client1"
+        },
+        {
+            "Date_Reserved": "2024-11-04",
+            "End_Time": "14:00:00",
+            "Number_Of_People": 2,
+            "Reservation_ID": 9,
+            "Restaurant_ID": 1,
+            "Start_Time": "12:00:00",
+            "User_ID": "client1"
+        }
+    ]
+}
+```
 
 ### [GET] Obtener reservas pasadas
-
 Este microservicio se encarga de devolver las reservaciones pasadas en base a una fecha.
 
-#### Endpoint:
+#### Endpoint
 
-#### Entradas:
+#### Entrada
 
-#### Salidas:
+#### Salida
 
 ### [GET] Obtener todas las reservas
 
 Este microservicio se encarga de devolver todas las reservaciones pasadas y futuras.
 
-#### Endpoint:
+#### Endpoint
 
-#### Entradas:
+#### Entrada
 
-#### Salidas:
+#### Salida
 
 ## Chatbot de retroalimentacion
 
@@ -382,8 +448,8 @@ Este microservicio se encarga de devolver todas las reservaciones pasadas y futu
 
 Este microservicio se encarga de recibir retroalimentación por parte del usuario y responder mediante el uso de un chatbot de google cloud.
 
-#### Endpoint:
+#### Endpoint
 
-#### Entradas:
+#### Entrada
 
-#### Salidas:
+#### Salida

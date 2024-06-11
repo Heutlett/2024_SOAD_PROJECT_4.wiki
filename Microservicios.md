@@ -146,11 +146,21 @@ La salida es un json con la siguiente estructura.
 
 Este microservicio se encarga de devolver recomendaciones de comidas al usuario en base a una o dos comidas ingresadas por el usuario.
 
-#### Endpoint:
+#### Endpoint
 
-#### Entradas:
+#### Entradas
+Las entradas son dos query paramas, el parametro dish1 es requerido y dish2 es opcional, a continuacion su estructura.
 
-#### Salidas:
+`dish1: int`
+`dish2: int`
+
+#### Salida
+La salida es un json con la siguiente estructura.
+
+```
+{"data": {"Main_Dish": "Pizza Margarita", "Drink": "Mojito", "Dessert": "Tiramisu"}, "status": 200, "message":
+"Recomendacion encontrada"}
+```
 
 ## Calendario
 

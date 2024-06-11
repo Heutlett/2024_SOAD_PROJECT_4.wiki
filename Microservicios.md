@@ -8,3 +8,4 @@ Las estructuras de salida se estandarizaron hasta cierto punto, pues cada micro-
     "data": #datos
 
 El valor de data es susceptible a cambios dependiendo del tipo de solicitud y micro-servicio. Esto se verá a mayor detalle en la siguiente sección.
+

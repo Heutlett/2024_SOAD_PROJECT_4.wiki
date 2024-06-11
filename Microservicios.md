@@ -21,7 +21,7 @@ Este microservicio se encarga de crear un nuevo usuario y añadirlo a la base de
 http://192.168.49.2:30004/crear-usuario
 
 #### Entrada
-Es un json en el body del request con la siguiente estructura.
+La entrada es un json en el body del request con la siguiente estructura.
 
 ```
 {
@@ -51,20 +51,46 @@ La salida es un json con la siguiente estructura.
 Este microservicio se encarga de verificar si el token de el usuario es valido y no ha expirado, ademas extrae los datos del usuario del token.
 
 #### Endpoint:
+http://192.168.49.2:30006/verificar-usuario?token=eyJhbGciOi...
 
-#### Entradas:
+#### Entrada:
+La entrada es un query param requerido con la siguiente estructura.
 
-#### Salidas:
+`token: string`
+
+#### Salida:
+La salida es un json con la siguiente estructura.
+```
+{
+    "message": "Usuario [('client1', '1917E33407C28366C8E3B975B17E7374589312676B90229ADB4CE6E58552E223', 'Fulana', 'Perez', 'Gonzalez', 'What is your favorite color?', 'EC7D56A01607001E6401366417C5E2EB00FFA0DF17CA1A9A831E0B32C8F11BF7')] encontrado",
+    "status": 200
+}
+```
 
 ### [GET] Obtener usuario
-
 Este microservicio se encarga de generar el token del usuario a partir de sus credenciales.
 
+
 #### Endpoint:
+http://192.168.49.2:30018/obtener-usuario?username=client1&password=client1
 
-#### Entradas:
+#### Entradas: 
+Las entradas son dos query params requeridos con la siguiente estructura.
 
-#### Salidas:
+`username: string`
+`password: string` 
+
+#### Salida:
+La salida es un json con la siguiente estructura.
+
+```
+{
+    "message": "Usuario encontrado y token generado.",
+    "status": 200,
+    "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6ImNsaWVudDEiLCJwYXNzd29yZCI6ImNsaWVudDEiLCJleHAiOjE3MTgxMjYzMzV9.3YypQ412e3bBK2fB7O2sYmXn3mjngrqCTSYD_C9rF_c",
+    "type": "client"
+}
+```
 
 ### [PUT] Cambiar contraseña
 

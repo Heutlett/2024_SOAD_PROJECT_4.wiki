@@ -147,6 +147,7 @@ La salida es un json con la siguiente estructura.
 Este microservicio se encarga de devolver recomendaciones de comidas al usuario en base a una o dos comidas ingresadas por el usuario.
 
 #### Endpoint
+http://192.168.49.2:30020/obtener-recomendacion?dish1=1&dish2=41
 
 #### Entradas
 Las entradas son dos query paramas, el parametro dish1 es requerido y dish2 es opcional, a continuacion su estructura.
@@ -158,8 +159,15 @@ Las entradas son dos query paramas, el parametro dish1 es requerido y dish2 es o
 La salida es un json con la siguiente estructura.
 
 ```
-{"data": {"Main_Dish": "Pizza Margarita", "Drink": "Mojito", "Dessert": "Tiramisu"}, "status": 200, "message":
-"Recomendacion encontrada"}
+{
+    "data": {
+        "Main_Dish": "Pizza Margarita",
+        "Drink": "Mojito",
+        "Dessert": "Tiramisu"
+    },
+    "status": 200,
+    "message": "Recomendacion encontrada"
+}
 ```
 
 ## Calendario
@@ -168,33 +176,58 @@ La salida es un json con la siguiente estructura.
 
 Este microservicio se encarga de devolver al usuario el calendario con las reservaciones actuales del restaurante.
 
-#### Endpoint:
+#### Endpoint
+http://192.168.49.2:30021/obtener-calendario
 
-#### Entradas:
+#### Entradas
 
-#### Salidas:
+#### Salida
 
 ## Reservaciones
 
 ### [POST] Crear reserva
-
 Este microservicio se encarga de crear una nueva reserva para un restaurante en específico.
 
-#### Endpoint:
+#### Endpoint
+http://192.168.49.2:30010/crear-reserva
 
-#### Entradas:
+#### Entrada
+La entrada es un json en el body con la siguiente estructura.
 
-#### Salidas:
+```
+{
+    "data":{
+        "method":"crear-reserva",
+        "token":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6ImNsaWVudDEiLCJwYXNzd29yZCI6ImNsaWVudDEiLCJleHAiOjE3MTgxMjgzMTJ9.itMSPJZ0czidoWWqGGwbQ0c3VxQ52iFk84ftakleqwE",
+        "restaurant_id":1,
+        "number_of_people": 2,
+        "reservation_date": "2024-12-04",
+        "start_time":"12:00:00",
+        "selected_tables":[
+            1
+        ]
+    }
+}
+```
+
+#### Salida
+La salida es un json con la siguiente estructura.
+```
+{
+    "data": "",
+    "message": "Reserva creada con éxito",
+    "status": 200
+}
+```
 
 ### [PUT] Editar reserva
-
 Este microservicio se encarga de editar una reserva existente en un restaurante en específico.
 
-#### Endpoint:
+#### Endpoint
 
-#### Entradas:
+#### Entrada
 
-#### Salidas:
+#### Salida
 
 ### [DELETE] Eliminar reserva
 

@@ -177,11 +177,63 @@ La salida es un json con la siguiente estructura.
 Este microservicio se encarga de devolver al usuario el calendario con las reservaciones actuales del restaurante.
 
 #### Endpoint
-http://192.168.49.2:30021/obtener-calendario
+http://192.168.49.2:30021/obtener-calendario?date=2024-10-04&start_time=12:00:00&restaurant_id=1
 
 #### Entradas
+Las entradas son tres query params requeridos y tienen la siguiente estructura.
+
+`date: date: YYYY-DD-MM`
+`start_time: date: HH:mm:ss`
+`restaurant_id: int`
 
 #### Salida
+
+```
+{
+    "data": {
+        "available_tables": [
+            {
+                "Chairs": 1,
+                "Table_ID": 2
+            },
+            {
+                "Chairs": 1,
+                "Table_ID": 3
+            },
+            {
+                "Chairs": 1,
+                "Table_ID": 4
+            },
+            {
+                "Chairs": 1,
+                "Table_ID": 5
+            },
+            {
+                "Chairs": 1,
+                "Table_ID": 6
+            },
+            {
+                "Chairs": 1,
+                "Table_ID": 7
+            },
+            {
+                "Chairs": 1,
+                "Table_ID": 8
+            },
+            {
+                "Chairs": 1,
+                "Table_ID": 9
+            },
+            {
+                "Chairs": 1,
+                "Table_ID": 10
+            }
+        ]
+    },
+    "message": "Mesas disponibles obtenidas correctamente.",
+    "status": 200
+}
+```
 
 ## Reservaciones
 

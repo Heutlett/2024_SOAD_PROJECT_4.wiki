@@ -25,7 +25,7 @@ Este microservicio se encarga de crear un nuevo usuario y añadirlo a la base de
 
 ### [GET] Verificar usuario
 
-Este microservicio se encarga de 
+Este microservicio se encarga de verificar si el token de el usuario es valido y no ha expirado, ademas extrae los datos del usuario del token.
 
 #### Entradas:
 
@@ -33,7 +33,7 @@ Este microservicio se encarga de
 
 ### [GET] Obtener usuario
 
-Este microservicio se encarga de 
+Este microservicio se encarga de generar el token del usuario a partir de sus credenciales.
 
 #### Entradas:
 
@@ -41,7 +41,7 @@ Este microservicio se encarga de
 
 ### [PUT] Cambiar contraseña
 
-Este microservicio se encarga de 
+Este microservicio se encarga de cambiar la contraseña del usuario y actualizarla en la base de datos.
 
 #### Entradas:
 
@@ -51,7 +51,7 @@ Este microservicio se encarga de
 
 ### [GET] Obtener menu
 
-Este microservicio se encarga de 
+Este microservicio se encarga de devolver el menu del restaurante al usuario.
 
 #### Entradas:
 
@@ -61,7 +61,7 @@ Este microservicio se encarga de
 
 ### [GET] Obtener recomendacion
 
-Este microservicio se encarga de 
+Este microservicio se encarga de devolver recomendaciones de comidas al usuario en base a una o dos comidas ingresadas por el usuario.
 
 #### Entradas:
 
@@ -71,7 +71,7 @@ Este microservicio se encarga de
 
 ### [GET] Obtener calendario
 
-Este microservicio se encarga de 
+Este microservicio se encarga de devolver al usuario el calendario con las reservaciones actuales del restaurante.
 
 #### Entradas:
 
@@ -81,7 +81,7 @@ Este microservicio se encarga de
 
 ### [POST] Crear reserva
 
-Este microservicio se encarga de 
+Este microservicio se encarga de crear una nueva reserva para un restaurante en específico.
 
 #### Entradas:
 
@@ -89,7 +89,7 @@ Este microservicio se encarga de
 
 ### [PUT] Editar reserva
 
-Este microservicio se encarga de 
+Este microservicio se encarga de editar una reserva existente en un restaurante en específico.
 
 #### Entradas:
 
@@ -97,7 +97,7 @@ Este microservicio se encarga de
 
 ### [DELETE] Eliminar reserva
 
-Este microservicio se encarga de 
+Este microservicio se encarga de eliminar una reserva existente en un restaurante en específico.
 
 #### Entradas:
 
@@ -105,7 +105,7 @@ Este microservicio se encarga de
 
 ### [GET] Obtener reserva puntual
 
-Este microservicio se encarga de 
+Este microservicio se encarga de devolver la información de una reservación específica.
 
 #### Entradas:
 
@@ -113,7 +113,7 @@ Este microservicio se encarga de
 
 ### [GET] Obtener reservas futuras
 
-Este microservicio se encarga de 
+Este microservicio se encarga de devolver las reservaciones futuras en base a una fecha.
 
 #### Entradas:
 
@@ -121,7 +121,7 @@ Este microservicio se encarga de
 
 ### [GET] Obtener reservas pasadas
 
-Este microservicio se encarga de 
+Este microservicio se encarga de devolver las reservaciones pasadas en base a una fecha.
 
 #### Entradas:
 
@@ -129,7 +129,7 @@ Este microservicio se encarga de
 
 ### [GET] Obtener todas las reservas
 
-Este microservicio se encarga de 
+Este microservicio se encarga de devolver todas las reservaciones pasadas y futuras.
 
 #### Entradas:
 
@@ -139,7 +139,7 @@ Este microservicio se encarga de
 
 ### [GET] Feedback chatbot
 
-Este microservicio se encarga de 
+Este microservicio se encarga de recibir retroalimentación por parte del usuario y responder mediante el uso de un chatbot de google cloud.
 
 #### Entradas:
 

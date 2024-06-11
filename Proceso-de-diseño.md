@@ -11,7 +11,10 @@ El mapeo de los Servicios a Microservicios se realizó primeramente migrando las
 ## Gestor de usuarios y autenticación
 El Servicio Gestor de Usuario y Autenticación anteriormente tenía las responsabilidades de crear un usuario, cambiar la contraseña, verificar el usuario y obtener información del usuario a partir del JWT Token. Ahora estas responsabilidades se dividieron dando como resultado los siguientes microservicios:
 
-* 
+* **[POST] crear_usuario:** Este microservicio se encarga de crear un nuevo usuario y añadirlo a la base de datos.
+* **[GET] verificar_usuario:** Este microservicio se encarga de verificar si el token de el usuario es valido y no ha expirado, ademas extrae los datos del usuario del token.
+* **[GET] obtener_usuario:** Este microservicio se encarga de generar el token del usuario a partir de sus credenciales.
+* **[PUT] cambiar_contrasena:** Este microservicio se encarga de cambiar la contraseña del usuario y actualizarla en la base de datos.
 
 ## Gestor de menú y recomendaciones
 

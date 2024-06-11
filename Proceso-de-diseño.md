@@ -44,7 +44,17 @@ Para el despliegue de los microservicios se utilizó la herramienta Minikube la 
 ![image](https://github.com/Heutlett/2024_SOAD_PROJECT_4/assets/44324449/fc2b8628-6c00-45f8-9e14-39b9a1e80e59)
 
 # Broker
+El broker implementado juega un papel fundamental en el sistema de restaurantes para simplificar la comunicación entre el frontend y el backend. El broker de mensajes actúa como un intermediario que facilita el intercambio de mensajes entre los diferentes microservicios y el frontend de manera eficiente y desacoplada. La decisión del uso del broker en el sistema fue tomada para evitar que el frontend requiera utilizar diferentes urls para cada microservicio debido a que hay más de 15 microservicios y un cambio minímo en algún puerto o url simplemente se debe corregir en el broker y no en cada parte donde es llamado en el frontend. A continuación, se muestra una imagen de la evidencia del uso del broker desarrollado con Flask en Python3.
+
+![image](https://github.com/Heutlett/2024_SOAD_PROJECT_4/assets/44324449/c5cd9739-c326-4563-82bc-4de8a9efc9dc)
 
 # Persistencia de datos
+Para la persistencia de datos en el sistema de restaurantes, se optó por utilizar una única base de datos para todos los microservicios. En un contexto más estricto de arquitectura de microservicios, lo ideal sería utilizar bases de datos separadas para cada microservicio, lo que permitiría una granularidad más fina y un aislamiento de datos más estricto. Sin embargo, tras un análisis exhaustivo de la complejidad del proyecto y las necesidades actuales, se concluyó que la implementación de múltiples bases de datos resultaría innecesariamente compleja.
 
+## Recomendaciones para mejoras
 
+### Bases de Datos Independientes por Restaurante
+Implementar una base de datos separada para cada restaurante permitiría un aislamiento de datos más granular y una mejor personalización de las soluciones de almacenamiento según las necesidades específicas de cada restaurante.
+
+### Base de Datos Separada para Gestión y Autenticación de Usuarios
+Separar la gestión y autenticación de usuarios en una base de datos independiente podría mejorar la seguridad y la escalabilidad de los servicios de autenticación, permitiendo un manejo más eficiente de las operaciones críticas de seguridad y autenticación de usuarios.

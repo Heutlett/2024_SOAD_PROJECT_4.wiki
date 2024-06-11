@@ -1,4 +1,4 @@
-El proceso que se siguió para el diseño del sistema de restaurantes utilizando microservicios fue descomponer los servicios que tenían multiples responsabilidad en microservicios con responsabilidad única. A continuación se muestra el diagrama de contexto del sistema, luego se detalla la descomposición de cada servicio en los microservicios resultantes, posteriormente se explica el uso del broker para la simplificación de la comunicación entre el frontend y el backend y finalmente se detallará la decisión tomada para la persistencia de datos.
+El proceso que se siguió para el diseño del sistema de restaurantes utilizando microservicios fue descomponer los servicios que tenían multiples responsabilidad en microservicios con responsabilidad única. A continuación se muestra el diagrama de contexto del sistema, luego se detalla la descomposición de cada servicio en los microservicios resultantes y el uso de Minikube como herramienta de despliegue local, posteriormente se explica el uso del broker para la simplificación de la comunicación entre el frontend y el backend y finalmente se detallará la decisión tomada para la persistencia de datos.
 
 # Diagrama de contexto
 
@@ -13,6 +13,8 @@ El proceso que se siguió para el diseño del sistema de restaurantes utilizando
 ## Gestor de reservaciones
 
 ## Chatbot de retroalimentación
+
+# Despliegue mediante Minikube
 
 # Broker
 

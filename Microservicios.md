@@ -21,9 +21,30 @@ Este microservicio se encarga de crear un nuevo usuario y añadirlo a la base de
 
 #### Endpoint:
 
-#### Entradas:
+#### Entrada: es un json en el body del request con la siguiente estructura.
 
-#### Salidas:
+```
+{
+    "data":{
+        "username": "gato",
+        "password": "soa",
+        "first_name": "Jimena",
+        "last_name1": "Leon",
+        "last_name2": "Huertas",
+        "security_question": "Color favorito?",
+        "security_answer": "Verde",
+        "method": "crear-usuario"
+    }
+}
+```
+
+#### Salida: la salida es un json con la siguiente estructura.
+
+```
+{
+    "mensaje": "Usuario creado exitosamente"
+}
+```
 
 ### [GET] Verificar usuario
 

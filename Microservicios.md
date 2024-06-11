@@ -17,7 +17,7 @@ A continuación, se detalla cada uno de los microservicios, es importante mencio
 ### [POST] Crear usuario
 Este microservicio se encarga de crear un nuevo usuario y añadirlo a la base de datos.
 
-#### Endpoint:
+#### Endpoint
 http://192.168.49.2:30004/crear-usuario
 
 #### Entrada
@@ -50,15 +50,15 @@ La salida es un json con la siguiente estructura.
 ### [GET] Verificar usuario
 Este microservicio se encarga de verificar si el token de el usuario es valido y no ha expirado, ademas extrae los datos del usuario del token.
 
-#### Endpoint:
+#### Endpoint
 http://192.168.49.2:30006/verificar-usuario?token=eyJhbGciOi...
 
-#### Entrada:
+#### Entrada
 La entrada es un query param requerido con la siguiente estructura.
 
 `token: string`
 
-#### Salida:
+#### Salida
 La salida es un json con la siguiente estructura.
 ```
 {
@@ -70,17 +70,16 @@ La salida es un json con la siguiente estructura.
 ### [GET] Obtener usuario
 Este microservicio se encarga de generar el token del usuario a partir de sus credenciales.
 
-
-#### Endpoint:
+#### Endpoint
 http://192.168.49.2:30018/obtener-usuario?username=client1&password=client1
 
-#### Entradas: 
+#### Entradas
 Las entradas son dos query params requeridos con la siguiente estructura.
 
 `username: string`
 `password: string` 
 
-#### Salida:
+#### Salida
 La salida es un json con la siguiente estructura.
 
 ```
@@ -96,11 +95,32 @@ La salida es un json con la siguiente estructura.
 
 Este microservicio se encarga de cambiar la contraseña del usuario y actualizarla en la base de datos.
 
-#### Endpoint:
+#### Endpoint
+http://192.168.49.2:30007/cambiar-contrasena
 
-#### Entradas:
+#### Entrada
+La entrada es un json en el body con la siguiente estructura.
 
-#### Salidas:
+```
+{
+    "data":{
+        "method": "cambiar-contrasena",
+        "username": "gato",
+        "new_password": "client1",
+        "security_answer":"Verde"
+    }
+}
+```
+
+#### Salida
+La salida es un json con la siguiente estructura.
+
+```
+{
+    "message": "La contrasena del usuario gato ha sido cambiada.",
+    "status": 200
+}
+```
 
 ## Menu
 

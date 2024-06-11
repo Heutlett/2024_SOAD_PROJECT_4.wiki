@@ -23,9 +23,17 @@ A continuación, se detalla cada uno de los microservicios, es importante mencio
 
 ### [PUT] Cambiar contraseña
 
+## Menu
+
+### [GET] Obtener menu
+
 ## Recomendaciones
 
 ### [GET] Obtener recomendacion
+
+## Calendario
+
+### [GET] Obtener calendario
 
 ## Reservaciones
 
@@ -43,3 +51,6 @@ A continuación, se detalla cada uno de los microservicios, es importante mencio
 
 ### [GET] Obtener todas las reservas
 
+## Chatbot de retroalimentacion
+
+### [GET] Feedback chatbot

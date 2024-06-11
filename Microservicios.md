@@ -17,40 +17,130 @@ A continuación, se detalla cada uno de los microservicios, es importante mencio
 
 ### [POST] Crear usuario
 
+Este microservicio se encarga de crear un nuevo usuario y añadirlo a la base de datos.
+
+#### Entradas:
+
+#### Salidas:
+
 ### [GET] Verificar usuario
+
+Este microservicio se encarga de 
+
+#### Entradas:
+
+#### Salidas:
 
 ### [GET] Obtener usuario
 
+Este microservicio se encarga de 
+
+#### Entradas:
+
+#### Salidas:
+
 ### [PUT] Cambiar contraseña
+
+Este microservicio se encarga de 
+
+#### Entradas:
+
+#### Salidas:
 
 ## Menu
 
 ### [GET] Obtener menu
 
+Este microservicio se encarga de 
+
+#### Entradas:
+
+#### Salidas:
+
 ## Recomendaciones
 
 ### [GET] Obtener recomendacion
+
+Este microservicio se encarga de 
+
+#### Entradas:
+
+#### Salidas:
 
 ## Calendario
 
 ### [GET] Obtener calendario
 
+Este microservicio se encarga de 
+
+#### Entradas:
+
+#### Salidas:
+
 ## Reservaciones
 
 ### [POST] Crear reserva
 
+Este microservicio se encarga de 
+
+#### Entradas:
+
+#### Salidas:
+
 ### [PUT] Editar reserva
+
+Este microservicio se encarga de 
+
+#### Entradas:
+
+#### Salidas:
 
 ### [DELETE] Eliminar reserva
 
+Este microservicio se encarga de 
+
+#### Entradas:
+
+#### Salidas:
+
 ### [GET] Obtener reserva puntual
+
+Este microservicio se encarga de 
+
+#### Entradas:
+
+#### Salidas:
 
 ### [GET] Obtener reservas futuras
 
+Este microservicio se encarga de 
+
+#### Entradas:
+
+#### Salidas:
+
 ### [GET] Obtener reservas pasadas
 
+Este microservicio se encarga de 
+
+#### Entradas:
+
+#### Salidas:
+
 ### [GET] Obtener todas las reservas
+
+Este microservicio se encarga de 
+
+#### Entradas:
+
+#### Salidas:
 
 ## Chatbot de retroalimentacion
 
 ### [GET] Feedback chatbot
+
+Este microservicio se encarga de 
+
+#### Entradas:
+
+#### Salidas:

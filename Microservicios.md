@@ -10,18 +10,18 @@ Las estructuras de salida se estandarizaron hasta cierto punto, pues cada micro-
 El valor de data es susceptible a cambios dependiendo del tipo de solicitud y micro-servicio. Esto se verá a mayor detalle en la siguiente sección.
 
 # Microservicios
-
 A continuación, se detalla cada uno de los microservicios, es importante mencionar que los microservicios se agrupan por categoria, sin embargo, cada uno es un microservicio aparte y tiene una unica responsabilidad, no debe confundirse y pensar que cada categoria tiene todos los endpoints que la conforman, esto es meramente para ordenarlos.
 
 ## Usuarios
 
 ### [POST] Crear usuario
-
 Este microservicio se encarga de crear un nuevo usuario y añadirlo a la base de datos.
 
 #### Endpoint:
+http://192.168.49.2:30004/crear-usuario
 
-#### Entrada: es un json en el body del request con la siguiente estructura.
+#### Entrada
+Es un json en el body del request con la siguiente estructura.
 
 ```
 {
@@ -38,7 +38,8 @@ Este microservicio se encarga de crear un nuevo usuario y añadirlo a la base de
 }
 ```
 
-#### Salida: la salida es un json con la siguiente estructura.
+#### Salida
+La salida es un json con la siguiente estructura.
 
 ```
 {
@@ -47,7 +48,6 @@ Este microservicio se encarga de crear un nuevo usuario y añadirlo a la base de
 ```
 
 ### [GET] Verificar usuario
-
 Este microservicio se encarga de verificar si el token de el usuario es valido y no ha expirado, ademas extrae los datos del usuario del token.
 
 #### Endpoint:

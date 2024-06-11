@@ -427,10 +427,40 @@ La salida es un json con la siguiente estructura.
 Este microservicio se encarga de devolver las reservaciones pasadas en base a una fecha.
 
 #### Endpoint
+http://192.168.49.2::30015/obtener-reserva/?time=pasadas&token=eyJhbGciOiJ...
 
 #### Entrada
+Las entradas son dos query params requeridos y tienen la siguiente estructura.
+
+`time: string: pasadas`
+`token: string: token del usuario`
 
 #### Salida
+La salida es un json con la siguiente estructura.
+
+```
+{  "data": [
+    {
+      "Date_Reserved": "2021-12-01",
+      "End_Time": "20:00:00",
+      "Number_Of_People": 4,
+      "Reservation_ID": 1,
+      "Restaurant_ID": 1,
+      "Start_Time": "18:00:00",
+      "User_ID": "client1"
+    },
+    {
+      "Date_Reserved": "2021-12-01",
+      "End_Time": "18:00:00",
+      "Number_Of_People": 2,
+      "Reservation_ID": 2,
+      "Restaurant_ID": 1,
+      "Start_Time": "16:00:00",
+      "User_ID": "client1"
+    }
+  ]
+}
+```
 
 ### [GET] Obtener todas las reservas
 Este microservicio se encarga de devolver todas las reservaciones pasadas y futuras.

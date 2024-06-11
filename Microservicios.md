@@ -19,6 +19,8 @@ A continuación, se detalla cada uno de los microservicios, es importante mencio
 
 Este microservicio se encarga de crear un nuevo usuario y añadirlo a la base de datos.
 
+#### Endpoint:
+
 #### Entradas:
 
 #### Salidas:
@@ -26,6 +28,8 @@ Este microservicio se encarga de crear un nuevo usuario y añadirlo a la base de
 ### [GET] Verificar usuario
 
 Este microservicio se encarga de verificar si el token de el usuario es valido y no ha expirado, ademas extrae los datos del usuario del token.
+
+#### Endpoint:
 
 #### Entradas:
 
@@ -35,6 +39,8 @@ Este microservicio se encarga de verificar si el token de el usuario es valido y
 
 Este microservicio se encarga de generar el token del usuario a partir de sus credenciales.
 
+#### Endpoint:
+
 #### Entradas:
 
 #### Salidas:
@@ -42,6 +48,8 @@ Este microservicio se encarga de generar el token del usuario a partir de sus cr
 ### [PUT] Cambiar contraseña
 
 Este microservicio se encarga de cambiar la contraseña del usuario y actualizarla en la base de datos.
+
+#### Endpoint:
 
 #### Entradas:
 
@@ -53,6 +61,8 @@ Este microservicio se encarga de cambiar la contraseña del usuario y actualizar
 
 Este microservicio se encarga de devolver el menu del restaurante al usuario.
 
+#### Endpoint:
+
 #### Entradas:
 
 #### Salidas:
@@ -62,6 +72,8 @@ Este microservicio se encarga de devolver el menu del restaurante al usuario.
 ### [GET] Obtener recomendacion
 
 Este microservicio se encarga de devolver recomendaciones de comidas al usuario en base a una o dos comidas ingresadas por el usuario.
+
+#### Endpoint:
 
 #### Entradas:
 
@@ -73,6 +85,8 @@ Este microservicio se encarga de devolver recomendaciones de comidas al usuario 
 
 Este microservicio se encarga de devolver al usuario el calendario con las reservaciones actuales del restaurante.
 
+#### Endpoint:
+
 #### Entradas:
 
 #### Salidas:
@@ -83,6 +97,8 @@ Este microservicio se encarga de devolver al usuario el calendario con las reser
 
 Este microservicio se encarga de crear una nueva reserva para un restaurante en específico.
 
+#### Endpoint:
+
 #### Entradas:
 
 #### Salidas:
@@ -90,6 +106,8 @@ Este microservicio se encarga de crear una nueva reserva para un restaurante en 
 ### [PUT] Editar reserva
 
 Este microservicio se encarga de editar una reserva existente en un restaurante en específico.
+
+#### Endpoint:
 
 #### Entradas:
 
@@ -99,6 +117,8 @@ Este microservicio se encarga de editar una reserva existente en un restaurante 
 
 Este microservicio se encarga de eliminar una reserva existente en un restaurante en específico.
 
+#### Endpoint:
+
 #### Entradas:
 
 #### Salidas:
@@ -106,6 +126,8 @@ Este microservicio se encarga de eliminar una reserva existente en un restaurant
 ### [GET] Obtener reserva puntual
 
 Este microservicio se encarga de devolver la información de una reservación específica.
+
+#### Endpoint:
 
 #### Entradas:
 
@@ -115,6 +137,8 @@ Este microservicio se encarga de devolver la información de una reservación es
 
 Este microservicio se encarga de devolver las reservaciones futuras en base a una fecha.
 
+#### Endpoint:
+
 #### Entradas:
 
 #### Salidas:
@@ -123,6 +147,8 @@ Este microservicio se encarga de devolver las reservaciones futuras en base a un
 
 Este microservicio se encarga de devolver las reservaciones pasadas en base a una fecha.
 
+#### Endpoint:
+
 #### Entradas:
 
 #### Salidas:
@@ -130,6 +156,8 @@ Este microservicio se encarga de devolver las reservaciones pasadas en base a un
 ### [GET] Obtener todas las reservas
 
 Este microservicio se encarga de devolver todas las reservaciones pasadas y futuras.
+
+#### Endpoint:
 
 #### Entradas:
 
@@ -140,6 +168,8 @@ Este microservicio se encarga de devolver todas las reservaciones pasadas y futu
 ### [GET] Feedback chatbot
 
 Este microservicio se encarga de recibir retroalimentación por parte del usuario y responder mediante el uso de un chatbot de google cloud.
+
+#### Endpoint:
 
 #### Entradas:
 

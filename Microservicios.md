@@ -12,12 +12,10 @@ El valor de data es susceptible a cambios dependiendo del tipo de solicitud y mi
 # Microservicios
 ## Gestor de usuarios
 
-### Crear usuario
+### [POST] Crear usuario
 
-### Verificar usuario
+### [GET] Verificar usuario
 
-### Obtener usuario
+### [GET] Obtener usuario
 
-### Verificar usuario
-
-### Cambiar contraseña
+### [PUT] Cambiar contraseña

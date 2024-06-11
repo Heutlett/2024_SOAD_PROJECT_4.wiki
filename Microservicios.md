@@ -10,7 +10,10 @@ Las estructuras de salida se estandarizaron hasta cierto punto, pues cada micro-
 El valor de data es susceptible a cambios dependiendo del tipo de solicitud y micro-servicio. Esto se verá a mayor detalle en la siguiente sección.
 
 # Microservicios
-## Gestor de usuarios
+
+A continuación, se detalla cada uno de los microservicios, es importante mencionar que los microservicios se agrupan por categoria, sin embargo, cada uno es un microservicio aparte y tiene una unica responsabilidad, no debe confundirse y pensar que cada categoria tiene todos los endpoints que la conforman, esto es meramente para ordenarlos.
+
+## Usuarios
 
 ### [POST] Crear usuario
 
@@ -19,3 +22,24 @@ El valor de data es susceptible a cambios dependiendo del tipo de solicitud y mi
 ### [GET] Obtener usuario
 
 ### [PUT] Cambiar contraseña
+
+## Recomendaciones
+
+### [GET] Obtener recomendacion
+
+## Reservaciones
+
+### [POST] Crear reserva
+
+### [PUT] Editar reserva
+
+### [DELETE] Eliminar reserva
+
+### [GET] Obtener reserva puntual
+
+### [GET] Obtener reservas futuras
+
+### [GET] Obtener reservas pasadas
+
+### [GET] Obtener todas las reservas
+

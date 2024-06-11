@@ -433,14 +433,61 @@ Este microservicio se encarga de devolver las reservaciones pasadas en base a un
 #### Salida
 
 ### [GET] Obtener todas las reservas
-
 Este microservicio se encarga de devolver todas las reservaciones pasadas y futuras.
 
 #### Endpoint
+http://192.168.49.2:30014/obtener-reserva/?time=all
 
 #### Entrada
+La entrada es un query param requerido y tiene la siguiente estructura.
+
+`time: string: all`
 
 #### Salida
+La salida es un json con la siguiente estructura.
+
+```
+{
+    "data": [
+        {
+            "Date_Reserved": "2024-10-04",
+            "End_Time": "14:00:00",
+            "Number_Of_People": 2,
+            "Reservation_ID": 6,
+            "Restaurant_ID": 1,
+            "Start_Time": "12:00:00",
+            "User_ID": "client1"
+        },
+        {
+            "Date_Reserved": "2024-11-04",
+            "End_Time": "14:00:00",
+            "Number_Of_People": 2,
+            "Reservation_ID": 7,
+            "Restaurant_ID": 1,
+            "Start_Time": "12:00:00",
+            "User_ID": "client1"
+        },
+        {
+            "Date_Reserved": "2024-10-04",
+            "End_Time": "14:00:00",
+            "Number_Of_People": 2,
+            "Reservation_ID": 8,
+            "Restaurant_ID": 1,
+            "Start_Time": "12:00:00",
+            "User_ID": "client1"
+        },
+        {
+            "Date_Reserved": "2024-11-04",
+            "End_Time": "14:00:00",
+            "Number_Of_People": 2,
+            "Reservation_ID": 9,
+            "Restaurant_ID": 1,
+            "Start_Time": "12:00:00",
+            "User_ID": "client1"
+        }
+    ]
+}
+```
 
 ## Chatbot de retroalimentacion
 
@@ -449,7 +496,20 @@ Este microservicio se encarga de devolver todas las reservaciones pasadas y futu
 Este microservicio se encarga de recibir retroalimentación por parte del usuario y responder mediante el uso de un chatbot de google cloud.
 
 #### Endpoint
+http://192.168.49.2:30022/feedback-chatbot?texto=Estoyalegre
 
 #### Entrada
+La entrada es un query param requerido de minimo 5 caracteres y tiene la siguiente estructura.
+
+`texto: string`
 
 #### Salida
+La salida es un json con la siguiente estructura.
+
+```
+{
+    "data": "That's wonderful to hear! We're glad you enjoyed your experience.",
+    "message": "OK",
+    "status_code": 200
+}
+```

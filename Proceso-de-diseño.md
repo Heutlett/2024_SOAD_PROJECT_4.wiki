@@ -18,11 +18,28 @@ El Servicio Gestor de Usuario y Autenticación anteriormente tenía las responsa
 
 ## Gestor de menú y recomendaciones
 
+El servicio Gestor de menú y recomendaciones tenía las responsabilidades de mostrar el menú del restaurante y realizar la recomendaciones de comidas en base a uno o dos platillos especificados por el usuario. Ahora estas responsabilidades se dividieron dando como resultado los siguientes microservicios:
+
+* **[GET] obtener_menu:** Este microservicio se encarga de devolver el menu del restaurante al usuario.
+* **[GET] obtener_recomendacion:** Este microservicio se encarga de devolver recomendaciones de comidas al usuario en base a una o dos comidas ingresadas por el usuario.
+
 ## Gestor de reservaciones
+El servicio Gestor de Reservaciones tenía las responsabilidades de crear, editar, eliminar y obtener reservas, así como también mostrar el calendario de disponibilidad de mesas del restaurante. Ahora estas responsabilidades se dividieron dando como resultado los siguientes microservicios:
+
+* **[POST] crear_reserva:** Este microservicio se encarga de crear una nueva reserva para un restaurante en específico.
+* **[PUT] editar_reserva:** Este microservicio se encarga de editar una reserva existente en un restaurante en específico.
+* **[DELETE] eliminar_reserva:** Este microservicio se encarga de eliminar una reserva existente en un restaurante en específico.
+* **[GET] obtener_reserva_puntual:** Este microservicio se encarga de devolver la información de una reservación específica.
+* **[GET] obtener_reservas_futuras:** Este microservicio se encarga de devolver las reservaciones futuras en base a una fecha.
+* **[GET] obtener_reservas_pasadas:** Este microservicio se encarga de devolver las reservaciones pasadas en base a una fecha.
+* **[GET] obtener_reservas_todas:** Este microservicio se encarga de devolver todas las reservaciones pasadas y futuras.
+* **[GET] obtener_calendario:** Este microservicio se encarga de devolver al usuario el calendario con las reservaciones actuales del restaurante.
 
 ## Chatbot de retroalimentación
+Esta funcionalidad ya era un microservicio anteriormente ya que solo tenía la responsabilidad de generar la retroalimentación por lo que no requirió un mapeo.
 
 # Despliegue mediante Minikube
+Para el despliegue de los microservicios se utilizó la herramienta Minikube la cual permite la capacidad de crear, probar y depurar microservicios en un entorno que simula un clúster de Kubernetes completo, pero localmente. Para cada microservicio se utilizó un pod de kubernetes, un pod es la unidad más pequeña y básica de despliegue en kubernetes, puede contener uno o más contenedores que comparten recursos y redes. Cada pod tiene un microservicio diferente y se acceden mediante la misma dirección ip pero con diferentes puertos. A continuación, se muestra una imagen donde se pueden observar los pods creados.
 
 ![image](https://github.com/Heutlett/2024_SOAD_PROJECT_4/assets/44324449/fc2b8628-6c00-45f8-9e14-39b9a1e80e59)
 
